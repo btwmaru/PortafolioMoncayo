@@ -1,0 +1,19 @@
+/*Agregar fuente*/
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Story Script", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+#inicio{
+    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url("../Assets/photo-1605379399642-870262d3d051.jpeg");
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+}
